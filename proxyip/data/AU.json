@@ -18,12 +18,6 @@
     "org": "Oracle Corporation"
   },
   {
-    "ip": "16.176.42.97",
-    "port": 443,
-    "code": "AU",
-    "org": "Amazon Corporate Services Pty Ltd"
-  },
-  {
     "ip": "176.97.68.17",
     "port": 443,
     "code": "AU",
@@ -70,5 +64,11 @@
     "port": 443,
     "code": "AU",
     "org": "Mammoth Media Pty Ltd"
+  },
+  {
+    "ip": "168.138.15.48",
+    "port": 443,
+    "code": "AU",
+    "org": "Oracle Cloud Infrastructure (ap-melbourne-1)"
   }
 ]

@@ -12,26 +12,8 @@
     "org": "POWER-SERVERS-ROLE-ORG"
   },
   {
-    "ip": "193.164.155.38",
-    "port": 443,
-    "code": "FI",
-    "org": "As56971"
-  },
-  {
     "ip": "91.184.243.190",
     "port": 4433,
-    "code": "FI",
-    "org": "Aeza International LTD"
-  },
-  {
-    "ip": "217.144.188.147",
-    "port": 8443,
-    "code": "FI",
-    "org": "Aeza International LTD"
-  },
-  {
-    "ip": "79.137.248.111",
-    "port": 443,
     "code": "FI",
     "org": "Aeza International LTD"
   },
@@ -46,12 +28,6 @@
     "port": 8443,
     "code": "FI",
     "org": "Smart Digital Ideas DOO"
-  },
-  {
-    "ip": "83.147.192.190",
-    "port": 443,
-    "code": "FI",
-    "org": "Aeza International LTD"
   },
   {
     "ip": "109.120.185.29",
@@ -120,12 +96,6 @@
     "org": "I-SERVERS LTD"
   },
   {
-    "ip": "185.92.183.41",
-    "port": 2053,
-    "code": "FI",
-    "org": "as56971 network"
-  },
-  {
     "ip": "45.133.245.28",
     "port": 443,
     "code": "FI",
@@ -160,18 +130,6 @@
     "port": 443,
     "code": "FI",
     "org": "CGI GLOBAL LIMITED"
-  },
-  {
-    "ip": "213.232.204.28",
-    "port": 2053,
-    "code": "FI",
-    "org": "as56971 network"
-  },
-  {
-    "ip": "213.232.204.28",
-    "port": 8443,
-    "code": "FI",
-    "org": "as56971 network"
   },
   {
     "ip": "31.58.137.132",
@@ -259,12 +217,6 @@
   },
   {
     "ip": "188.130.206.87",
-    "port": 443,
-    "code": "FI",
-    "org": "CGI GLOBAL LIMITED"
-  },
-  {
-    "ip": "94.183.190.104",
     "port": 443,
     "code": "FI",
     "org": "CGI GLOBAL LIMITED"
@@ -367,12 +319,6 @@
   },
   {
     "ip": "31.56.206.215",
-    "port": 443,
-    "code": "FI",
-    "org": "CGI GLOBAL LIMITED"
-  },
-  {
-    "ip": "31.57.105.139",
     "port": 443,
     "code": "FI",
     "org": "CGI GLOBAL LIMITED"
@@ -612,12 +558,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.199",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.158.238.218",
     "port": 443,
     "code": "FI",
@@ -685,12 +625,6 @@
   },
   {
     "ip": "172.64.223.214",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.238.191",
     "port": 443,
     "code": "FI",
     "org": "Cloudflare WARP"
@@ -780,12 +714,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.91",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "81.19.139.231",
     "port": 443,
     "code": "FI",
@@ -859,12 +787,6 @@
   },
   {
     "ip": "162.158.237.170",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.238.87",
     "port": 443,
     "code": "FI",
     "org": "Cloudflare WARP"
@@ -1008,12 +930,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.155",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.158.238.164",
     "port": 443,
     "code": "FI",
@@ -1152,12 +1068,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.217",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.159.96.13",
     "port": 443,
     "code": "FI",
@@ -1290,12 +1200,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.77",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.159.96.47",
     "port": 443,
     "code": "FI",
@@ -1416,18 +1320,6 @@
     "org": ""
   },
   {
-    "ip": "162.158.238.9",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.238.101",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.158.237.182",
     "port": 443,
     "code": "FI",
@@ -1438,12 +1330,6 @@
     "port": 443,
     "code": "FI",
     "org": "Snowd Security OU"
-  },
-  {
-    "ip": "162.158.238.103",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
   },
   {
     "ip": "82.40.57.175",
@@ -1500,12 +1386,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.183",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.159.96.58",
     "port": 443,
     "code": "FI",
@@ -1528,12 +1408,6 @@
     "port": 443,
     "code": "FI",
     "org": "Aeza Group LLC"
-  },
-  {
-    "ip": "213.155.11.171",
-    "port": 443,
-    "code": "FI",
-    "org": "Vdska FL1"
   },
   {
     "ip": "167.17.177.118",
@@ -1650,12 +1524,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.238.109",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "193.47.60.233",
     "port": 443,
     "code": "FI",
@@ -1696,5 +1564,77 @@
     "port": 443,
     "code": "FI",
     "org": "Snowd Security OU"
+  },
+  {
+    "ip": "91.217.76.192",
+    "port": 443,
+    "code": "FI",
+    "org": "FIRST SERVER, SOCIEDAD LIMITADA"
+  },
+  {
+    "ip": "185.254.158.117",
+    "port": 443,
+    "code": "FI",
+    "org": "Individual Entrepreneur Anton Levin"
+  },
+  {
+    "ip": "178.17.53.85",
+    "port": 443,
+    "code": "FI",
+    "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "77.105.130.229",
+    "port": 443,
+    "code": "FI",
+    "org": "New Hosting Technologies LLC"
+  },
+  {
+    "ip": "78.17.39.165",
+    "port": 443,
+    "code": "FI",
+    "org": "Snowd Security OU"
+  },
+  {
+    "ip": "151.245.139.125",
+    "port": 443,
+    "code": "FI",
+    "org": "Hostkey B.V"
+  },
+  {
+    "ip": "172.64.223.80",
+    "port": 443,
+    "code": "FI",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "185.17.2.161",
+    "port": 443,
+    "code": "FI",
+    "org": "POWER-SERVERS-ROLE-ORG"
+  },
+  {
+    "ip": "162.159.96.45",
+    "port": 443,
+    "code": "FI",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "31.77.202.244",
+    "port": 443,
+    "code": "FI",
+    "org": "Xorek.Cloud Helsinki"
+  },
+  {
+    "ip": "65.109.188.196",
+    "port": 443,
+    "code": "FI",
+    "org": "Hetzner Online GmbH"
+  },
+  {
+    "ip": "83.147.216.34",
+    "port": 443,
+    "code": "FI",
+    "org": "NetCrafters OU"
   }
 ]

@@ -42,12 +42,6 @@
     "org": "EGIHosting"
   },
   {
-    "ip": "45.133.17.106",
-    "port": 443,
-    "code": "CA",
-    "org": ""
-  },
-  {
     "ip": "159.203.18.237",
     "port": 443,
     "code": "CA",
@@ -106,5 +100,17 @@
     "port": 443,
     "code": "CA",
     "org": "DigitalOcean, LLC"
+  },
+  {
+    "ip": "140.238.144.211",
+    "port": 443,
+    "code": "CA",
+    "org": "Oracle Cloud Infrastructure (ca-toronto-1)"
+  },
+  {
+    "ip": "140.238.152.64",
+    "port": 443,
+    "code": "CA",
+    "org": "Oracle Cloud Infrastructure (ca-toronto-1)"
   }
 ]

@@ -12,22 +12,10 @@
     "org": "SIA VEESP"
   },
   {
-    "ip": "195.123.211.204",
-    "port": 81,
-    "code": "LV",
-    "org": "Green Floid LLC"
-  },
-  {
     "ip": "188.253.20.190",
     "port": 443,
     "code": "LV",
     "org": "SIA VEESP"
-  },
-  {
-    "ip": "92.118.148.225",
-    "port": 443,
-    "code": "LV",
-    "org": "Friendhosting LTD"
   },
   {
     "ip": "195.135.253.121",
@@ -90,12 +78,6 @@
     "org": "Versija SIA"
   },
   {
-    "ip": "188.253.23.155",
-    "port": 443,
-    "code": "LV",
-    "org": "SIA VEESP"
-  },
-  {
     "ip": "31.56.27.128",
     "port": 443,
     "code": "LV",
@@ -133,18 +115,6 @@
   },
   {
     "ip": "46.8.228.102",
-    "port": 443,
-    "code": "LV",
-    "org": "CGI GLOBAL LIMITED"
-  },
-  {
-    "ip": "77.73.71.200",
-    "port": 443,
-    "code": "LV",
-    "org": "SIA VEESP"
-  },
-  {
-    "ip": "217.60.6.227",
     "port": 443,
     "code": "LV",
     "org": "CGI GLOBAL LIMITED"
@@ -256,5 +226,11 @@
     "port": 443,
     "code": "LV",
     "org": "Veesp"
+  },
+  {
+    "ip": "94.183.235.131",
+    "port": 443,
+    "code": "LV",
+    "org": "CGI GLOBAL LIMITED"
   }
 ]

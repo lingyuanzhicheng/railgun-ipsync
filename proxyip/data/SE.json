@@ -156,12 +156,6 @@
     "org": "NyaNet"
   },
   {
-    "ip": "5.175.236.48",
-    "port": 443,
-    "code": "SE",
-    "org": "NyaNet"
-  },
-  {
     "ip": "89.22.226.39",
     "port": 443,
     "code": "SE",
@@ -220,18 +214,6 @@
     "port": 443,
     "code": "SE",
     "org": "Internetport Sweden AB"
-  },
-  {
-    "ip": "31.77.158.172",
-    "port": 443,
-    "code": "SE",
-    "org": ""
-  },
-  {
-    "ip": "45.137.81.23",
-    "port": 443,
-    "code": "SE",
-    "org": "Aeza Network Stockholm"
   },
   {
     "ip": "172.68.183.65",
@@ -906,12 +888,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "104.23.221.151",
-    "port": 443,
-    "code": "SE",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "196.196.5.26",
     "port": 443,
     "code": "SE",
@@ -954,12 +930,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "89.125.37.204",
-    "port": 443,
-    "code": "SE",
-    "org": "Andris Jakovlevs"
-  },
-  {
     "ip": "138.124.102.224",
     "port": 443,
     "code": "SE",
@@ -985,12 +955,6 @@
   },
   {
     "ip": "141.98.161.36",
-    "port": 443,
-    "code": "SE",
-    "org": "WorkTitans B.V"
-  },
-  {
-    "ip": "185.153.180.9",
     "port": 443,
     "code": "SE",
     "org": "WorkTitans B.V"
@@ -1104,18 +1068,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "192.145.30.27",
-    "port": 443,
-    "code": "SE",
-    "org": "Baykov Ilya Sergeevich"
-  },
-  {
-    "ip": "172.232.149.77",
-    "port": 443,
-    "code": "SE",
-    "org": "Akamai Technologies, Inc."
-  },
-  {
     "ip": "16.171.218.156",
     "port": 443,
     "code": "SE",
@@ -1132,12 +1084,6 @@
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "176.124.202.109",
-    "port": 443,
-    "code": "SE",
-    "org": "Aeza International LTD"
   },
   {
     "ip": "104.23.217.151",
@@ -1234,18 +1180,6 @@
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "89.125.37.137",
-    "port": 443,
-    "code": "SE",
-    "org": "Andris Jakovlevs"
-  },
-  {
-    "ip": "89.125.37.200",
-    "port": 443,
-    "code": "SE",
-    "org": "Andris Jakovlevs"
   },
   {
     "ip": "147.45.79.3",
@@ -1440,12 +1374,6 @@
     "org": "Oneprovider.com"
   },
   {
-    "ip": "62.182.198.178",
-    "port": 443,
-    "code": "SE",
-    "org": "SIA VEESP"
-  },
-  {
     "ip": "104.23.218.69",
     "port": 443,
     "code": "SE",
@@ -1492,5 +1420,29 @@
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "46.21.81.230",
+    "port": 443,
+    "code": "SE",
+    "org": "Baykov Ilya Sergeevich"
+  },
+  {
+    "ip": "2.26.101.82",
+    "port": 443,
+    "code": "SE",
+    "org": "Play2go Customers Network"
+  },
+  {
+    "ip": "31.77.158.93",
+    "port": 443,
+    "code": "SE",
+    "org": ""
+  },
+  {
+    "ip": "89.22.238.215",
+    "port": 443,
+    "code": "SE",
+    "org": "Servers Tech Fzco"
   }
 ]

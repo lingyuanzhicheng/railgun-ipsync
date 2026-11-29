@@ -12,12 +12,6 @@
     "org": "Alibaba Cloud - SG"
   },
   {
-    "ip": "5.34.176.119",
-    "port": 81,
-    "code": "SG",
-    "org": "Green Floid LLC"
-  },
-  {
     "ip": "129.150.36.188",
     "port": 53435,
     "code": "SG",
@@ -90,12 +84,6 @@
     "org": "DigitalOcean, LLC"
   },
   {
-    "ip": "103.253.145.105",
-    "port": 443,
-    "code": "SG",
-    "org": "Digital Ocean, Inc."
-  },
-  {
     "ip": "178.93.160.236",
     "port": 443,
     "code": "SG",
@@ -136,12 +124,6 @@
     "port": 443,
     "code": "SG",
     "org": ""
-  },
-  {
-    "ip": "129.121.129.25",
-    "port": 443,
-    "code": "SG",
-    "org": "Oracle Corporation"
   },
   {
     "ip": "139.59.118.255",
@@ -262,12 +244,6 @@
     "port": 443,
     "code": "SG",
     "org": "Private Customer"
-  },
-  {
-    "ip": "206.189.39.92",
-    "port": 443,
-    "code": "SG",
-    "org": "DigitalOcean, LLC"
   },
   {
     "ip": "13.250.131.37",
@@ -1276,5 +1252,23 @@
     "port": 443,
     "code": "SG",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "134.185.85.155",
+    "port": 443,
+    "code": "SG",
+    "org": "Oracle Cloud Infrastructure (ap-singapore-1)"
+  },
+  {
+    "ip": "157.228.130.244",
+    "port": 443,
+    "code": "SG",
+    "org": ""
+  },
+  {
+    "ip": "177.5.66.59",
+    "port": 443,
+    "code": "SG",
+    "org": "Hong Kong Communications International Co., limited"
   }
 ]

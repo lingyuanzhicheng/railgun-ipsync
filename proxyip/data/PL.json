@@ -60,12 +60,6 @@
     "org": "The Constant Company, LLC"
   },
   {
-    "ip": "217.12.206.160",
-    "port": 81,
-    "code": "PL",
-    "org": "GREEN FLOID LLC"
-  },
-  {
     "ip": "145.239.88.255",
     "port": 8443,
     "code": "PL",
@@ -148,12 +142,6 @@
     "port": 443,
     "code": "PL",
     "org": "Individual Entrepreneur Anton Levin"
-  },
-  {
-    "ip": "91.92.46.117",
-    "port": 443,
-    "code": "PL",
-    "org": "Baykov Ilya Sergeevich"
   },
   {
     "ip": "191.101.184.50",
@@ -264,12 +252,6 @@
     "org": "Baykov Ilya Sergeevich"
   },
   {
-    "ip": "147.45.126.112",
-    "port": 443,
-    "code": "PL",
-    "org": "Global Connectivity Solutions LLP"
-  },
-  {
     "ip": "147.45.126.196",
     "port": 443,
     "code": "PL",
@@ -378,12 +360,6 @@
     "org": "Baykov Ilya Sergeevich"
   },
   {
-    "ip": "64.176.70.75",
-    "port": 443,
-    "code": "PL",
-    "org": "The Constant Company, LLC"
-  },
-  {
     "ip": "78.17.173.67",
     "port": 443,
     "code": "PL",
@@ -397,6 +373,12 @@
   },
   {
     "ip": "138.124.64.105",
+    "port": 443,
+    "code": "PL",
+    "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "147.45.126.182",
     "port": 443,
     "code": "PL",
     "org": "Global Connectivity Solutions LLP"

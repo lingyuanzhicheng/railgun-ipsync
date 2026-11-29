@@ -108,12 +108,6 @@
     "org": "FIRST SERVER, SOCIEDAD LIMITADA"
   },
   {
-    "ip": "31.129.49.103",
-    "port": 443,
-    "code": "RU",
-    "org": "Selectel"
-  },
-  {
     "ip": "45.90.218.180",
     "port": 443,
     "code": "RU",
@@ -210,18 +204,6 @@
     "org": "Hosting technology LTD"
   },
   {
-    "ip": "84.54.57.138",
-    "port": 443,
-    "code": "RU",
-    "org": "Cloud.ru"
-  },
-  {
-    "ip": "91.243.86.18",
-    "port": 443,
-    "code": "RU",
-    "org": "EdgeCenter LLC"
-  },
-  {
     "ip": "139.100.227.28",
     "port": 443,
     "code": "RU",
@@ -252,12 +234,6 @@
     "org": "Datacheap LLC"
   },
   {
-    "ip": "5.35.127.57",
-    "port": 443,
-    "code": "RU",
-    "org": "Adminvps"
-  },
-  {
     "ip": "212.192.14.28",
     "port": 443,
     "code": "RU",
@@ -270,19 +246,7 @@
     "org": "Datacheap LLC"
   },
   {
-    "ip": "45.130.151.217",
-    "port": 443,
-    "code": "RU",
-    "org": "IPX - FZCO"
-  },
-  {
     "ip": "176.113.81.56",
-    "port": 443,
-    "code": "RU",
-    "org": "MT FINANCE LLC"
-  },
-  {
-    "ip": "85.208.208.231",
     "port": 443,
     "code": "RU",
     "org": "MT FINANCE LLC"
@@ -334,12 +298,6 @@
     "port": 443,
     "code": "RU",
     "org": "AdminVPS OOO"
-  },
-  {
-    "ip": "193.124.130.170",
-    "port": 443,
-    "code": "RU",
-    "org": ""
   },
   {
     "ip": "212.220.211.85",
@@ -424,5 +382,35 @@
     "port": 443,
     "code": "RU",
     "org": "OAO Mgts)"
+  },
+  {
+    "ip": "45.129.2.201",
+    "port": 443,
+    "code": "RU",
+    "org": "iNet Ltd"
+  },
+  {
+    "ip": "178.20.41.204",
+    "port": 443,
+    "code": "RU",
+    "org": "Hosting technology LTD"
+  },
+  {
+    "ip": "188.225.34.155",
+    "port": 443,
+    "code": "RU",
+    "org": "JSC \"TIMEWEB\""
+  },
+  {
+    "ip": "46.29.118.247",
+    "port": 443,
+    "code": "RU",
+    "org": "Okay-Telecom Ltd."
+  },
+  {
+    "ip": "95.188.72.67",
+    "port": 443,
+    "code": "RU",
+    "org": "OJSC Rostelecom"
   }
 ]

@@ -84,12 +84,6 @@
     "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
   },
   {
-    "ip": "64.176.54.102",
-    "port": 443,
-    "code": "JP",
-    "org": "The Constant Company, LLC"
-  },
-  {
     "ip": "151.145.78.30",
     "port": 443,
     "code": "JP",
@@ -136,12 +130,6 @@
     "port": 443,
     "code": "JP",
     "org": "SAKURA Internet Inc."
-  },
-  {
-    "ip": "103.214.68.45",
-    "port": 443,
-    "code": "JP",
-    "org": "EXTRAVM"
   },
   {
     "ip": "167.179.117.9",
@@ -504,12 +492,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "43.130.241.204",
-    "port": 443,
-    "code": "JP",
-    "org": "Tencent Cloud Computing"
-  },
-  {
     "ip": "172.70.199.102",
     "port": 443,
     "code": "JP",
@@ -624,15 +606,27 @@
     "org": "OrangeVPS LLC"
   },
   {
-    "ip": "147.45.49.205",
-    "port": 443,
-    "code": "JP",
-    "org": "Global Connectivity Solutions LLP"
-  },
-  {
     "ip": "64.110.101.125",
     "port": 443,
     "code": "JP",
     "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
+  },
+  {
+    "ip": "160.16.62.225",
+    "port": 443,
+    "code": "JP",
+    "org": "SAKURA"
+  },
+  {
+    "ip": "160.16.123.110",
+    "port": 443,
+    "code": "JP",
+    "org": "SAKURA Internet Inc."
+  },
+  {
+    "ip": "161.33.135.154",
+    "port": 443,
+    "code": "JP",
+    "org": "Oracle Cloud Infrastructure (ap-tokyo-1)"
   }
 ]

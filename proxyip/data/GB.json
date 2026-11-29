@@ -84,12 +84,6 @@
     "org": "Oracle Cloud Infrastructure (uk-london-1)"
   },
   {
-    "ip": "35.176.187.206",
-    "port": 443,
-    "code": "GB",
-    "org": "AWS EC2 (eu-west-2)"
-  },
-  {
     "ip": "5.83.218.80",
     "port": 443,
     "code": "GB",
@@ -1572,12 +1566,6 @@
     "org": "DC5 aci shared"
   },
   {
-    "ip": "95.214.180.220",
-    "port": 443,
-    "code": "GB",
-    "org": "Eugamehost"
-  },
-  {
     "ip": "162.158.73.6",
     "port": 443,
     "code": "GB",
@@ -2646,9 +2634,9 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "51.241.130.35",
+    "ip": "18.134.196.127",
     "port": 443,
     "code": "GB",
-    "org": "Bage Cloud LLC"
+    "org": "AWS EC2 (eu-west-2)"
   }
 ]

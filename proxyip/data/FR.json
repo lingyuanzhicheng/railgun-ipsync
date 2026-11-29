@@ -168,12 +168,6 @@
     "org": "Hostkey B.V"
   },
   {
-    "ip": "88.218.79.114",
-    "port": 443,
-    "code": "FR",
-    "org": "RackNerd LLC"
-  },
-  {
     "ip": "144.31.214.124",
     "port": 443,
     "code": "FR",
@@ -1066,12 +1060,6 @@
     "port": 443,
     "code": "FR",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "217.60.37.72",
-    "port": 443,
-    "code": "FR",
-    "org": "CGI GLOBAL LIMITED"
   },
   {
     "ip": "132.243.204.84",
@@ -2220,22 +2208,10 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "194.76.147.171",
-    "port": 443,
-    "code": "FR",
-    "org": "Beafort Limited"
-  },
-  {
     "ip": "194.76.154.230",
     "port": 443,
     "code": "FR",
     "org": "Beafort Limited"
-  },
-  {
-    "ip": "194.113.235.62",
-    "port": 443,
-    "code": "FR",
-    "org": "Global Connectivity Solutions LLP"
   },
   {
     "ip": "92.118.168.112",
@@ -2476,12 +2452,6 @@
     "port": 443,
     "code": "FR",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "5.135.211.253",
-    "port": 443,
-    "code": "FR",
-    "org": "Keramat Dahr Mahdi"
   },
   {
     "ip": "172.68.234.195",
@@ -3073,6 +3043,30 @@
   },
   {
     "ip": "2.7.113.69",
+    "port": 443,
+    "code": "FR",
+    "org": ""
+  },
+  {
+    "ip": "163.172.157.35",
+    "port": 443,
+    "code": "FR",
+    "org": "ONLINE"
+  },
+  {
+    "ip": "5.157.51.83",
+    "port": 443,
+    "code": "FR",
+    "org": ""
+  },
+  {
+    "ip": "94.183.188.21",
+    "port": 443,
+    "code": "FR",
+    "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "5.157.51.85",
     "port": 443,
     "code": "FR",
     "org": ""
