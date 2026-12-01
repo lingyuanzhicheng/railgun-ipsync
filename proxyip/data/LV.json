@@ -48,12 +48,6 @@
     "org": "Versija Ltd."
   },
   {
-    "ip": "31.56.117.15",
-    "port": 443,
-    "code": "LV",
-    "org": "CGI GLOBAL LIMITED"
-  },
-  {
     "ip": "94.158.219.248",
     "port": 443,
     "code": "LV",
@@ -232,5 +226,17 @@
     "port": 443,
     "code": "LV",
     "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "188.130.154.155",
+    "port": 443,
+    "code": "LV",
+    "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "188.253.23.41",
+    "port": 443,
+    "code": "LV",
+    "org": "SIA VEESP"
   }
 ]

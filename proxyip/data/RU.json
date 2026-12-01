@@ -84,12 +84,6 @@
     "org": "DTLN Cloudone"
   },
   {
-    "ip": "95.182.120.255",
-    "port": 443,
-    "code": "RU",
-    "org": "Ildar Gilmutdinov PE"
-  },
-  {
     "ip": "185.247.185.103",
     "port": 443,
     "code": "RU",
@@ -336,12 +330,6 @@
     "org": "Hosting technology LTD"
   },
   {
-    "ip": "217.70.20.11",
-    "port": 443,
-    "code": "RU",
-    "org": "Informational-measuring systems Ltd."
-  },
-  {
     "ip": "194.28.31.154",
     "port": 443,
     "code": "RU",
@@ -352,12 +340,6 @@
     "port": 443,
     "code": "RU",
     "org": "Selectel"
-  },
-  {
-    "ip": "31.192.111.185",
-    "port": 443,
-    "code": "RU",
-    "org": "LLC IT BASIS"
   },
   {
     "ip": "93.77.165.232",
@@ -412,5 +394,11 @@
     "port": 443,
     "code": "RU",
     "org": "OJSC Rostelecom"
+  },
+  {
+    "ip": "193.124.130.170",
+    "port": 443,
+    "code": "RU",
+    "org": ""
   }
 ]

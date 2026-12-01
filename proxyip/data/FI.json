@@ -744,18 +744,6 @@
     "org": "Snowd Security OU"
   },
   {
-    "ip": "212.237.219.73",
-    "port": 443,
-    "code": "FI",
-    "org": "Hostkey B.V"
-  },
-  {
-    "ip": "151.243.145.139",
-    "port": 443,
-    "code": "FI",
-    "org": "Hostkey B.V"
-  },
-  {
     "ip": "78.153.139.20",
     "port": 443,
     "code": "FI",
@@ -1002,12 +990,6 @@
     "org": "Hostkey B.V"
   },
   {
-    "ip": "212.237.219.229",
-    "port": 443,
-    "code": "FI",
-    "org": "Hostkey B.V"
-  },
-  {
     "ip": "162.159.96.17",
     "port": 443,
     "code": "FI",
@@ -1132,12 +1114,6 @@
     "port": 443,
     "code": "FI",
     "org": "Hostkey B.V"
-  },
-  {
-    "ip": "176.125.254.60",
-    "port": 443,
-    "code": "FI",
-    "org": ""
   },
   {
     "ip": "78.40.211.113",
@@ -1314,12 +1290,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "135.181.244.78",
-    "port": 443,
-    "code": "FI",
-    "org": ""
-  },
-  {
     "ip": "162.158.237.182",
     "port": 443,
     "code": "FI",
@@ -1363,30 +1333,6 @@
   },
   {
     "ip": "172.64.223.100",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.237.15",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.237.117",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.238.176",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.58",
     "port": 443,
     "code": "FI",
     "org": "Cloudflare WARP"
@@ -1452,73 +1398,7 @@
     "org": "First Server NET VL"
   },
   {
-    "ip": "135.136.177.174",
-    "port": 443,
-    "code": "FI",
-    "org": "POWER-SERVERS-ROLE-ORG"
-  },
-  {
-    "ip": "162.158.238.202",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.26",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.46",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.101",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.102",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.159.96.109",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.64.223.40",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.64.223.128",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.64.223.184",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.237.115",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.237.134",
     "port": 443,
     "code": "FI",
     "org": "Cloudflare WARP"
@@ -1530,25 +1410,7 @@
     "org": "Baykov Ilya Sergeevich"
   },
   {
-    "ip": "162.159.96.87",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.159.96.99",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.64.223.230",
-    "port": 443,
-    "code": "FI",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.237.133",
     "port": 443,
     "code": "FI",
     "org": "Cloudflare WARP"
@@ -1576,12 +1438,6 @@
     "port": 443,
     "code": "FI",
     "org": "Individual Entrepreneur Anton Levin"
-  },
-  {
-    "ip": "178.17.53.85",
-    "port": 443,
-    "code": "FI",
-    "org": "Global Connectivity Solutions LLP"
   },
   {
     "ip": "77.105.130.229",
@@ -1620,12 +1476,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "31.77.202.244",
-    "port": 443,
-    "code": "FI",
-    "org": "Xorek.Cloud Helsinki"
-  },
-  {
     "ip": "65.109.188.196",
     "port": 443,
     "code": "FI",
@@ -1636,5 +1486,41 @@
     "port": 443,
     "code": "FI",
     "org": "NetCrafters OU"
+  },
+  {
+    "ip": "95.81.113.186",
+    "port": 443,
+    "code": "FI",
+    "org": "POWER-SERVERS-ROLE-ORG"
+  },
+  {
+    "ip": "45.136.126.75",
+    "port": 443,
+    "code": "FI",
+    "org": "Beafort Limited"
+  },
+  {
+    "ip": "83.143.112.221",
+    "port": 443,
+    "code": "FI",
+    "org": "Play2go International Limited"
+  },
+  {
+    "ip": "132.243.24.155",
+    "port": 443,
+    "code": "FI",
+    "org": "POWER-SERVERS-ROLE-ORG"
+  },
+  {
+    "ip": "138.124.17.217",
+    "port": 443,
+    "code": "FI",
+    "org": "WAIcore Ltd"
+  },
+  {
+    "ip": "157.180.21.152",
+    "port": 443,
+    "code": "FI",
+    "org": "Hetzner"
   }
 ]

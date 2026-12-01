@@ -84,18 +84,6 @@
     "org": ""
   },
   {
-    "ip": "124.244.55.157",
-    "port": 443,
-    "code": "HK",
-    "org": "Hong Kong Broadband Network Ltd"
-  },
-  {
-    "ip": "34.96.247.17",
-    "port": 443,
-    "code": "HK",
-    "org": "Google Cloud (asia-east2)"
-  },
-  {
     "ip": "185.132.125.163",
     "port": 443,
     "code": "HK",
@@ -103,6 +91,12 @@
   },
   {
     "ip": "156.224.76.205",
+    "port": 443,
+    "code": "HK",
+    "org": "Akile LTD"
+  },
+  {
+    "ip": "45.202.248.172",
     "port": 443,
     "code": "HK",
     "org": "Akile LTD"

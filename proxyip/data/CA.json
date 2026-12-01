@@ -6,12 +6,6 @@
     "org": "Amazon Data Services Canada"
   },
   {
-    "ip": "45.133.18.31",
-    "port": 443,
-    "code": "CA",
-    "org": "ITGLOBAL.COM NL B.V."
-  },
-  {
     "ip": "68.233.122.42",
     "port": 443,
     "code": "CA",
@@ -112,5 +106,11 @@
     "port": 443,
     "code": "CA",
     "org": "Oracle Cloud Infrastructure (ca-toronto-1)"
+  },
+  {
+    "ip": "167.160.188.156",
+    "port": 443,
+    "code": "CA",
+    "org": ""
   }
 ]

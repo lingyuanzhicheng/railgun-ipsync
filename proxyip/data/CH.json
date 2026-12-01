@@ -138,12 +138,6 @@
     "org": "Infomaniak Cloud"
   },
   {
-    "ip": "185.234.213.169",
-    "port": 443,
-    "code": "CH",
-    "org": "Misaka Network, Inc"
-  },
-  {
     "ip": "38.180.161.128",
     "port": 443,
     "code": "CH",
@@ -268,5 +262,23 @@
     "port": 443,
     "code": "CH",
     "org": "IT Hostline Ltd"
+  },
+  {
+    "ip": "45.85.93.49",
+    "port": 443,
+    "code": "CH",
+    "org": "Serva ONE LTD"
+  },
+  {
+    "ip": "213.176.18.42",
+    "port": 443,
+    "code": "CH",
+    "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "38.180.84.40",
+    "port": 443,
+    "code": "CH",
+    "org": "3NT SOLUTIONS LLP"
   }
 ]
