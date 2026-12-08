@@ -12,12 +12,6 @@
     "org": "Oracle Public Cloud"
   },
   {
-    "ip": "146.56.42.21",
-    "port": 7777,
-    "code": "KR",
-    "org": "Cloudflare London, LLC"
-  },
-  {
     "ip": "132.226.21.116",
     "port": 6056,
     "code": "KR",
@@ -28,12 +22,6 @@
     "port": 443,
     "code": "KR",
     "org": "SK Broadband Co Ltd"
-  },
-  {
-    "ip": "158.247.250.157",
-    "port": 81,
-    "code": "KR",
-    "org": "The Constant Company, LLC"
   },
   {
     "ip": "144.24.87.69",
@@ -558,12 +546,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "20.41.123.20",
-    "port": 443,
-    "code": "KR",
-    "org": "Microsoft Azure Cloud (koreacentral)"
-  },
-  {
     "ip": "162.158.15.115",
     "port": 443,
     "code": "KR",
@@ -936,12 +918,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "43.131.242.223",
-    "port": 443,
-    "code": "KR",
-    "org": "Tencent Cloud Computing"
-  },
-  {
     "ip": "172.71.109.13",
     "port": 443,
     "code": "KR",
@@ -960,15 +936,123 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "43.133.253.45",
-    "port": 443,
-    "code": "KR",
-    "org": "Tencent Cloud Computing"
-  },
-  {
     "ip": "140.245.70.145",
     "port": 443,
     "code": "KR",
     "org": "Oracle Cloud Infrastructure (ap-chuncheon-1)"
+  },
+  {
+    "ip": "146.56.180.103",
+    "port": 443,
+    "code": "KR",
+    "org": "Oracle Cloud Infrastructure (ap-seoul-1)"
+  },
+  {
+    "ip": "162.158.15.55",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.15.155",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.138.16",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.109.21",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.109.22",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.111.60",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.111.70",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.111.96",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.138.247",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.109.6",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.109.145",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.110.59",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.110.240",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.111.121",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.15.71",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.15.77",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.138.8",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.138.22",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
   }
 ]

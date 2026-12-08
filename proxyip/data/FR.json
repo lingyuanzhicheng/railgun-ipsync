@@ -42,12 +42,6 @@
     "org": "Contabo GmbH"
   },
   {
-    "ip": "45.95.174.117",
-    "port": 2020,
-    "code": "FR",
-    "org": "Mo's Operations GmbH"
-  },
-  {
     "ip": "88.218.77.234",
     "port": 8443,
     "code": "FR",
@@ -162,12 +156,6 @@
     "org": "SERV.HOST GROUP LTD"
   },
   {
-    "ip": "195.133.81.231",
-    "port": 443,
-    "code": "FR",
-    "org": "UniversCloud"
-  },
-  {
     "ip": "185.234.100.40",
     "port": 443,
     "code": "FR",
@@ -198,22 +186,10 @@
     "org": "CGI GLOBAL LIMITED"
   },
   {
-    "ip": "185.171.202.243",
-    "port": 443,
-    "code": "FR",
-    "org": "Dyjix"
-  },
-  {
     "ip": "188.92.28.24",
     "port": 443,
     "code": "FR",
     "org": "Baykov Ilya Sergeevich"
-  },
-  {
-    "ip": "37.60.232.144",
-    "port": 443,
-    "code": "FR",
-    "org": "Contabo GmbH"
   },
   {
     "ip": "144.31.214.138",
@@ -1296,12 +1272,6 @@
     "org": "YottaSrc"
   },
   {
-    "ip": "188.92.28.145",
-    "port": 443,
-    "code": "FR",
-    "org": "Baykov Ilya Sergeevich"
-  },
-  {
     "ip": "162.158.21.191",
     "port": 443,
     "code": "FR",
@@ -1486,12 +1456,6 @@
     "port": 443,
     "code": "FR",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "82.70.232.70",
-    "port": 443,
-    "code": "FR",
-    "org": "Oracle Cloud Infrastructure (eu-marseille-1)"
   },
   {
     "ip": "172.69.222.123",
@@ -2872,5 +2836,191 @@
     "port": 443,
     "code": "FR",
     "org": "OVH Hispano"
+  },
+  {
+    "ip": "217.60.37.34",
+    "port": 443,
+    "code": "FR",
+    "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "172.71.127.155",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.130.8",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.23.146",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.22.6",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.234.241",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.235.81",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.232.82",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.21.28",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.21.168",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.23.118",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.156.48",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.156.57",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.234.66",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.234.239",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.70.108.29",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.223.12",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.122.9",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.125.161",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.126.77",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.134.253",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.135.64",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.64.179.78",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.151.148",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.151.167",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.222.96",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.159.122.30",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.159.123.122",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.234.220",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.134.213",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.23.226.49",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
   }
 ]

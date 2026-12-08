@@ -90,12 +90,6 @@
     "org": "OVH VPS WAW"
   },
   {
-    "ip": "82.40.38.216",
-    "port": 443,
-    "code": "PL",
-    "org": "Hostkey B.V"
-  },
-  {
     "ip": "91.108.237.23",
     "port": 443,
     "code": "PL",
@@ -190,12 +184,6 @@
     "port": 443,
     "code": "PL",
     "org": "Baykov Ilya Sergeevich"
-  },
-  {
-    "ip": "94.183.209.96",
-    "port": 443,
-    "code": "PL",
-    "org": "Ethernity Network"
   },
   {
     "ip": "145.239.90.29",
@@ -300,12 +288,6 @@
     "org": "GF PL GDN"
   },
   {
-    "ip": "89.125.38.235",
-    "port": 443,
-    "code": "PL",
-    "org": "Snowd Security OU"
-  },
-  {
     "ip": "185.138.90.41",
     "port": 443,
     "code": "PL",
@@ -316,12 +298,6 @@
     "port": 443,
     "code": "PL",
     "org": "The Constant Company, LLC"
-  },
-  {
-    "ip": "143.20.97.128",
-    "port": 443,
-    "code": "PL",
-    "org": "TABS-HOSTING"
   },
   {
     "ip": "147.45.126.109",
@@ -366,24 +342,6 @@
     "org": "Mevspace SP Z O O"
   },
   {
-    "ip": "138.124.64.105",
-    "port": 443,
-    "code": "PL",
-    "org": "Global Connectivity Solutions LLP"
-  },
-  {
-    "ip": "147.45.126.182",
-    "port": 443,
-    "code": "PL",
-    "org": "Global Connectivity Solutions LLP"
-  },
-  {
-    "ip": "64.176.70.75",
-    "port": 443,
-    "code": "PL",
-    "org": "The Constant Company, LLC"
-  },
-  {
     "ip": "78.17.159.204",
     "port": 443,
     "code": "PL",
@@ -394,5 +352,17 @@
     "port": 443,
     "code": "PL",
     "org": "GF PL GDN"
+  },
+  {
+    "ip": "89.125.27.97",
+    "port": 443,
+    "code": "PL",
+    "org": "Snowd Security OU"
+  },
+  {
+    "ip": "147.45.126.112",
+    "port": 443,
+    "code": "PL",
+    "org": "Global Connectivity Solutions LLP"
   }
 ]

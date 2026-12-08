@@ -378,12 +378,6 @@
     "org": "Choopa, LLC"
   },
   {
-    "ip": "172.237.27.202",
-    "port": 443,
-    "code": "JP",
-    "org": "Akamai Technologies, Inc."
-  },
-  {
     "ip": "172.238.19.67",
     "port": 443,
     "code": "JP",
@@ -522,22 +516,10 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "177.3.89.196",
-    "port": 443,
-    "code": "JP",
-    "org": ""
-  },
-  {
     "ip": "172.70.199.82",
     "port": 443,
     "code": "JP",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "168.138.212.80",
-    "port": 443,
-    "code": "JP",
-    "org": "Oracle Cloud Infrastructure (ap-tokyo-1)"
   },
   {
     "ip": "103.201.131.215",
@@ -570,12 +552,6 @@
     "org": "Oracle Cloud Infrastructure (ap-tokyo-1)"
   },
   {
-    "ip": "147.79.59.19",
-    "port": 443,
-    "code": "JP",
-    "org": ""
-  },
-  {
     "ip": "152.70.85.63",
     "port": 443,
     "code": "JP",
@@ -586,24 +562,6 @@
     "port": 443,
     "code": "JP",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "74.82.192.82",
-    "port": 443,
-    "code": "JP",
-    "org": "IT7 Networks Inc"
-  },
-  {
-    "ip": "178.239.117.172",
-    "port": 443,
-    "code": "JP",
-    "org": "OrangeVPS LLC"
-  },
-  {
-    "ip": "64.110.101.125",
-    "port": 443,
-    "code": "JP",
-    "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
   },
   {
     "ip": "160.16.62.225",
@@ -622,5 +580,17 @@
     "port": 443,
     "code": "JP",
     "org": ""
+  },
+  {
+    "ip": "140.83.86.166",
+    "port": 443,
+    "code": "JP",
+    "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
+  },
+  {
+    "ip": "147.45.49.205",
+    "port": 443,
+    "code": "JP",
+    "org": "Global Connectivity Solutions LLP"
   }
 ]

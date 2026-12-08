@@ -30,12 +30,6 @@
     "org": "JSC TIMEWEB"
   },
   {
-    "ip": "45.90.218.109",
-    "port": 443,
-    "code": "RU",
-    "org": "Firstbyte Hosting"
-  },
-  {
     "ip": "103.113.68.210",
     "port": 443,
     "code": "RU",
@@ -114,12 +108,6 @@
     "org": "BitWeb LLC"
   },
   {
-    "ip": "2.26.104.87",
-    "port": 443,
-    "code": "RU",
-    "org": "Xorek.Cloud Moscow"
-  },
-  {
     "ip": "194.226.20.225",
     "port": 443,
     "code": "RU",
@@ -130,12 +118,6 @@
     "port": 443,
     "code": "RU",
     "org": "JSC \"TIMEWEB\""
-  },
-  {
-    "ip": "77.37.238.5",
-    "port": 443,
-    "code": "RU",
-    "org": ""
   },
   {
     "ip": "81.85.78.197",
@@ -282,12 +264,6 @@
     "org": "Helou LLC"
   },
   {
-    "ip": "192.144.57.214",
-    "port": 443,
-    "code": "RU",
-    "org": "Hosting technology LTD"
-  },
-  {
     "ip": "157.22.230.81",
     "port": 443,
     "code": "RU",
@@ -322,12 +298,6 @@
     "port": 443,
     "code": "RU",
     "org": "POWER-SERVERS-ROLE-ORG"
-  },
-  {
-    "ip": "83.217.214.34",
-    "port": 443,
-    "code": "RU",
-    "org": "Hosting technology LTD"
   },
   {
     "ip": "194.28.31.154",
@@ -372,12 +342,6 @@
     "org": "iNet Ltd"
   },
   {
-    "ip": "178.20.41.204",
-    "port": 443,
-    "code": "RU",
-    "org": "Hosting technology LTD"
-  },
-  {
     "ip": "188.225.34.155",
     "port": 443,
     "code": "RU",
@@ -396,9 +360,27 @@
     "org": "OJSC Rostelecom"
   },
   {
-    "ip": "193.124.130.170",
+    "ip": "84.252.75.139",
     "port": 443,
     "code": "RU",
     "org": ""
+  },
+  {
+    "ip": "31.192.111.185",
+    "port": 443,
+    "code": "RU",
+    "org": "LLC IT BASIS"
+  },
+  {
+    "ip": "217.70.20.11",
+    "port": 443,
+    "code": "RU",
+    "org": "Informational-measuring systems Ltd."
+  },
+  {
+    "ip": "84.54.57.138",
+    "port": 443,
+    "code": "RU",
+    "org": "Cloud.ru"
   }
 ]
