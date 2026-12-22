@@ -12,40 +12,10 @@
     "org": "GLB Bulut Teknolojisi Limited Sirketi"
   },
   {
-    "ip": "87.120.222.199",
-    "port": 443,
-    "code": "CH",
-    "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP"
-  },
-  {
     "ip": "16.63.207.85",
     "port": 443,
     "code": "CH",
     "org": "Amazon Data Services Switzerland"
-  },
-  {
-    "ip": "83.228.193.162",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Cloud"
-  },
-  {
-    "ip": "83.228.193.177",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Cloud"
-  },
-  {
-    "ip": "83.228.193.188",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Cloud"
-  },
-  {
-    "ip": "83.228.198.53",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Cloud"
   },
   {
     "ip": "84.234.17.132",
@@ -58,12 +28,6 @@
     "port": 443,
     "code": "CH",
     "org": "Oracle Cloud Infrastructure (eu-zurich-1)"
-  },
-  {
-    "ip": "83.228.193.229",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Cloud"
   },
   {
     "ip": "152.67.85.239",
@@ -174,12 +138,6 @@
     "org": "UP-NETWORK Sarl"
   },
   {
-    "ip": "84.234.31.84",
-    "port": 443,
-    "code": "CH",
-    "org": "Infomaniak Network SA"
-  },
-  {
     "ip": "179.237.108.163",
     "port": 443,
     "code": "CH",
@@ -262,5 +220,17 @@
     "port": 443,
     "code": "CH",
     "org": "3NT SOLUTIONS LLP"
+  },
+  {
+    "ip": "199.68.196.67",
+    "port": 443,
+    "code": "CH",
+    "org": "Fornex Hosting S.L."
+  },
+  {
+    "ip": "66.163.116.182",
+    "port": 443,
+    "code": "CH",
+    "org": "GTHost"
   }
 ]

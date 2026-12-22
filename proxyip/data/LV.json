@@ -42,22 +42,10 @@
     "org": "Sia Nano IT"
   },
   {
-    "ip": "193.68.89.220",
-    "port": 443,
-    "code": "LV",
-    "org": "Versija Ltd."
-  },
-  {
     "ip": "94.158.219.248",
     "port": 443,
     "code": "LV",
     "org": "SIA VEESP"
-  },
-  {
-    "ip": "31.58.77.150",
-    "port": 443,
-    "code": "LV",
-    "org": "Cloud Backbone"
   },
   {
     "ip": "195.135.254.135",
@@ -156,22 +144,10 @@
     "org": "CGI GLOBAL LIMITED"
   },
   {
-    "ip": "217.177.34.98",
-    "port": 443,
-    "code": "LV",
-    "org": "Vdska LV1"
-  },
-  {
     "ip": "193.124.22.212",
     "port": 443,
     "code": "LV",
     "org": "Baxet Group Inc"
-  },
-  {
-    "ip": "81.85.74.208",
-    "port": 443,
-    "code": "LV",
-    "org": "Vdska LV1"
   },
   {
     "ip": "185.135.86.41",
@@ -204,12 +180,6 @@
     "org": ""
   },
   {
-    "ip": "217.60.4.249",
-    "port": 443,
-    "code": "LV",
-    "org": "CloudBackbone"
-  },
-  {
     "ip": "185.242.105.114",
     "port": 443,
     "code": "LV",
@@ -222,15 +192,21 @@
     "org": "CGI GLOBAL LIMITED"
   },
   {
-    "ip": "188.253.23.41",
+    "ip": "94.158.219.94",
     "port": 443,
     "code": "LV",
     "org": "SIA VEESP"
   },
   {
-    "ip": "94.158.219.94",
+    "ip": "217.60.62.9",
     "port": 443,
     "code": "LV",
-    "org": "SIA VEESP"
+    "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "94.183.178.27",
+    "port": 443,
+    "code": "LV",
+    "org": "CGI GLOBAL LIMITED"
   }
 ]

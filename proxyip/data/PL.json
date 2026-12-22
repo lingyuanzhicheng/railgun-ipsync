@@ -1,17 +1,5 @@
 [
   {
-    "ip": "70.34.243.123",
-    "port": 443,
-    "code": "PL",
-    "org": "The Constant Company, LLC"
-  },
-  {
-    "ip": "37.252.10.91",
-    "port": 443,
-    "code": "PL",
-    "org": "IROKO Networks Corporation"
-  },
-  {
     "ip": "38.180.51.120",
     "port": 443,
     "code": "PL",
@@ -66,12 +54,6 @@
     "org": "OVH VPS WAW"
   },
   {
-    "ip": "51.77.58.226",
-    "port": 443,
-    "code": "PL",
-    "org": "OVH Sp. z o. o."
-  },
-  {
     "ip": "185.253.44.97",
     "port": 443,
     "code": "PL",
@@ -88,12 +70,6 @@
     "port": 2053,
     "code": "PL",
     "org": "OVH VPS WAW"
-  },
-  {
-    "ip": "91.108.237.23",
-    "port": 443,
-    "code": "PL",
-    "org": ""
   },
   {
     "ip": "212.119.43.76",
@@ -186,12 +162,6 @@
     "org": "Baykov Ilya Sergeevich"
   },
   {
-    "ip": "145.239.90.29",
-    "port": 443,
-    "code": "PL",
-    "org": "OVH Sp. z o. o"
-  },
-  {
     "ip": "151.243.232.6",
     "port": 443,
     "code": "PL",
@@ -244,12 +214,6 @@
     "port": 443,
     "code": "PL",
     "org": "Global Connectivity Solutions LLP"
-  },
-  {
-    "ip": "191.44.81.93",
-    "port": 443,
-    "code": "PL",
-    "org": "Private Customer"
   },
   {
     "ip": "194.110.4.88",
@@ -324,12 +288,6 @@
     "org": "GF PL GDN"
   },
   {
-    "ip": "31.169.126.35",
-    "port": 443,
-    "code": "PL",
-    "org": "Baykov Ilya Sergeevich"
-  },
-  {
     "ip": "78.17.173.67",
     "port": 443,
     "code": "PL",
@@ -364,5 +322,17 @@
     "port": 443,
     "code": "PL",
     "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "138.124.64.105",
+    "port": 443,
+    "code": "PL",
+    "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "82.118.20.195",
+    "port": 443,
+    "code": "PL",
+    "org": "GF PL GDN"
   }
 ]

@@ -48,22 +48,10 @@
     "org": "The Constant Company, LLC"
   },
   {
-    "ip": "146.56.188.74",
-    "port": 443,
-    "code": "KR",
-    "org": "Oracle Cloud Infrastructure (ap-seoul-1)"
-  },
-  {
     "ip": "193.123.231.237",
     "port": 443,
     "code": "KR",
     "org": "Oracle Cloud Infrastructure (ap-seoul-1)"
-  },
-  {
-    "ip": "152.67.210.234",
-    "port": 443,
-    "code": "KR",
-    "org": "Oracle Cloud Infrastructure (ap-chuncheon-1)"
   },
   {
     "ip": "47.80.57.116",
@@ -942,12 +930,6 @@
     "org": "Oracle Cloud Infrastructure (ap-chuncheon-1)"
   },
   {
-    "ip": "146.56.180.103",
-    "port": 443,
-    "code": "KR",
-    "org": "Oracle Cloud Infrastructure (ap-seoul-1)"
-  },
-  {
     "ip": "162.158.15.55",
     "port": 443,
     "code": "KR",
@@ -1051,6 +1033,36 @@
   },
   {
     "ip": "162.158.138.22",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "43.131.242.223",
+    "port": 443,
+    "code": "KR",
+    "org": "Tencent Cloud Computing"
+  },
+  {
+    "ip": "162.158.138.110",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.111.84",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.138.84",
+    "port": 443,
+    "code": "KR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.109.181",
     "port": 443,
     "code": "KR",
     "org": "Cloudflare WARP"

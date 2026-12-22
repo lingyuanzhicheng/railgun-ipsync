@@ -72,12 +72,6 @@
     "org": "Oracle Public Cloud"
   },
   {
-    "ip": "45.32.127.54",
-    "port": 443,
-    "code": "SG",
-    "org": "Vultr Holdings, LLC"
-  },
-  {
     "ip": "159.65.1.74",
     "port": 443,
     "code": "SG",
@@ -1237,6 +1231,24 @@
   },
   {
     "ip": "162.158.190.109",
+    "port": 443,
+    "code": "SG",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.124.53",
+    "port": 443,
+    "code": "SG",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.108.4",
+    "port": 443,
+    "code": "SG",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.189.99",
     "port": 443,
     "code": "SG",
     "org": "Cloudflare WARP"

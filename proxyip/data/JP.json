@@ -60,24 +60,6 @@
     "org": "Cloudflare London, LLC"
   },
   {
-    "ip": "217.142.230.253",
-    "port": 587,
-    "code": "JP",
-    "org": "Oracle Corporation"
-  },
-  {
-    "ip": "217.142.250.195",
-    "port": 587,
-    "code": "JP",
-    "org": "Oracle Corporation"
-  },
-  {
-    "ip": "138.2.49.197",
-    "port": 587,
-    "code": "JP",
-    "org": "Oracle Corporation"
-  },
-  {
     "ip": "168.138.46.67",
     "port": 443,
     "code": "JP",
@@ -115,12 +97,6 @@
   },
   {
     "ip": "160.16.103.102",
-    "port": 443,
-    "code": "JP",
-    "org": "SAKURA Internet Inc."
-  },
-  {
-    "ip": "160.16.109.149",
     "port": 443,
     "code": "JP",
     "org": "SAKURA Internet Inc."
@@ -208,12 +184,6 @@
     "port": 443,
     "code": "JP",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "54.95.106.234",
-    "port": 443,
-    "code": "JP",
-    "org": "AWS EC2 (ap-northeast-1)"
   },
   {
     "ip": "172.70.199.154",
@@ -370,12 +340,6 @@
     "port": 443,
     "code": "JP",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "167.179.75.237",
-    "port": 443,
-    "code": "JP",
-    "org": "Choopa, LLC"
   },
   {
     "ip": "172.238.19.67",
@@ -576,21 +540,9 @@
     "org": "SAKURA Internet Inc."
   },
   {
-    "ip": "107.148.118.151",
-    "port": 443,
-    "code": "JP",
-    "org": ""
-  },
-  {
-    "ip": "140.83.86.166",
+    "ip": "64.110.101.125",
     "port": 443,
     "code": "JP",
     "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
-  },
-  {
-    "ip": "147.45.49.205",
-    "port": 443,
-    "code": "JP",
-    "org": "Global Connectivity Solutions LLP"
   }
 ]
