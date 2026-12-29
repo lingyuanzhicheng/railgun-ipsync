@@ -496,5 +496,29 @@
     "port": 443,
     "code": "TW",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.242.40",
+    "port": 443,
+    "code": "TW",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.242.84",
+    "port": 443,
+    "code": "TW",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.221.97",
+    "port": 443,
+    "code": "TW",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.87.27",
+    "port": 443,
+    "code": "TW",
+    "org": "Cloudflare WARP"
   }
 ]

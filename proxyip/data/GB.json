@@ -330,12 +330,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.71.26.55",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "162.158.73.29",
     "port": 443,
     "code": "GB",
@@ -528,12 +522,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.68.229.29",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.68.229.98",
     "port": 443,
     "code": "GB",
@@ -553,12 +541,6 @@
   },
   {
     "ip": "172.70.84.168",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.70.86.96",
     "port": 443,
     "code": "GB",
     "org": "Cloudflare WARP"
@@ -1312,12 +1294,6 @@
     "port": 443,
     "code": "GB",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "95.179.228.112",
-    "port": 443,
-    "code": "GB",
-    "org": "Vultr Holdings LLC London"
   },
   {
     "ip": "78.129.165.129",
@@ -2190,12 +2166,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "18.134.196.127",
-    "port": 443,
-    "code": "GB",
-    "org": "AWS EC2 (eu-west-2)"
-  },
-  {
     "ip": "172.70.160.211",
     "port": 443,
     "code": "GB",
@@ -2389,6 +2359,18 @@
   },
   {
     "ip": "172.69.224.167",
+    "port": 443,
+    "code": "GB",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.178.63",
+    "port": 443,
+    "code": "GB",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.213.99",
     "port": 443,
     "code": "GB",
     "org": "Cloudflare WARP"

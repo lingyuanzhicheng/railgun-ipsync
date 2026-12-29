@@ -36,18 +36,6 @@
     "org": "Alibaba.com LLC"
   },
   {
-    "ip": "8.219.155.125",
-    "port": 443,
-    "code": "SG",
-    "org": "Alibaba.com Singapore E-Commerce Private Limited"
-  },
-  {
-    "ip": "8.222.185.236",
-    "port": 443,
-    "code": "SG",
-    "org": "Alibaba.com Singapore E-Commerce Private Limited"
-  },
-  {
     "ip": "8.222.193.153",
     "port": 443,
     "code": "SG",
@@ -94,18 +82,6 @@
     "port": 443,
     "code": "SG",
     "org": ""
-  },
-  {
-    "ip": "188.239.9.91",
-    "port": 443,
-    "code": "SG",
-    "org": ""
-  },
-  {
-    "ip": "149.28.153.207",
-    "port": 443,
-    "code": "SG",
-    "org": "Vultr Holdings, LLC"
   },
   {
     "ip": "43.174.218.1",
@@ -1252,5 +1228,11 @@
     "port": 443,
     "code": "SG",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "177.5.66.59",
+    "port": 443,
+    "code": "SG",
+    "org": "Hong Kong Communications International Co., limited"
   }
 ]

@@ -108,12 +108,6 @@
     "org": "SAKURA Internet Inc."
   },
   {
-    "ip": "167.179.117.9",
-    "port": 443,
-    "code": "JP",
-    "org": "Choopa, LLC"
-  },
-  {
     "ip": "172.70.199.72",
     "port": 443,
     "code": "JP",
@@ -342,12 +336,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.238.19.67",
-    "port": 443,
-    "code": "JP",
-    "org": "Akamai Technologies, Inc."
-  },
-  {
     "ip": "64.176.62.94",
     "port": 443,
     "code": "JP",
@@ -516,12 +504,6 @@
     "org": "Oracle Cloud Infrastructure (ap-tokyo-1)"
   },
   {
-    "ip": "152.70.85.63",
-    "port": 443,
-    "code": "JP",
-    "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
-  },
-  {
     "ip": "172.70.199.86",
     "port": 443,
     "code": "JP",
@@ -538,11 +520,5 @@
     "port": 443,
     "code": "JP",
     "org": "SAKURA Internet Inc."
-  },
-  {
-    "ip": "64.110.101.125",
-    "port": 443,
-    "code": "JP",
-    "org": "Oracle Cloud Infrastructure (ap-osaka-1)"
   }
 ]

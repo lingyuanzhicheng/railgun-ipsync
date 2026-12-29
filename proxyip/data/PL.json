@@ -288,18 +288,6 @@
     "org": "GF PL GDN"
   },
   {
-    "ip": "78.17.173.67",
-    "port": 443,
-    "code": "PL",
-    "org": "Snowd Security OU"
-  },
-  {
-    "ip": "91.211.13.153",
-    "port": 443,
-    "code": "PL",
-    "org": "Mevspace SP Z O O"
-  },
-  {
     "ip": "78.17.159.204",
     "port": 443,
     "code": "PL",
@@ -310,12 +298,6 @@
     "port": 443,
     "code": "PL",
     "org": "GF PL GDN"
-  },
-  {
-    "ip": "89.125.27.97",
-    "port": 443,
-    "code": "PL",
-    "org": "Snowd Security OU"
   },
   {
     "ip": "147.45.126.112",
@@ -330,9 +312,15 @@
     "org": "Global Connectivity Solutions LLP"
   },
   {
-    "ip": "82.118.20.195",
+    "ip": "37.252.10.91",
     "port": 443,
     "code": "PL",
-    "org": "GF PL GDN"
+    "org": "IROKO Networks Corporation"
+  },
+  {
+    "ip": "217.30.10.55",
+    "port": 443,
+    "code": "PL",
+    "org": "Melbikomas UAB"
   }
 ]

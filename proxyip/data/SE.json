@@ -54,12 +54,6 @@
     "org": "xorek.cloud International LTD"
   },
   {
-    "ip": "37.252.9.236",
-    "port": 443,
-    "code": "SE",
-    "org": "ISPIRIA Networks Ltd"
-  },
-  {
     "ip": "91.186.217.49",
     "port": 443,
     "code": "SE",
@@ -84,12 +78,6 @@
     "org": "Hostup AB"
   },
   {
-    "ip": "51.20.202.203",
-    "port": 443,
-    "code": "SE",
-    "org": "AWS EC2 (eu-north-1)"
-  },
-  {
     "ip": "89.22.236.0",
     "port": 443,
     "code": "SE",
@@ -112,12 +100,6 @@
     "port": 443,
     "code": "SE",
     "org": "Play2go Customers Network"
-  },
-  {
-    "ip": "5.175.236.54",
-    "port": 443,
-    "code": "SE",
-    "org": "NyaNet"
   },
   {
     "ip": "196.196.5.28",
@@ -148,12 +130,6 @@
     "port": 443,
     "code": "SE",
     "org": "Aeza International LTD"
-  },
-  {
-    "ip": "5.175.236.36",
-    "port": 443,
-    "code": "SE",
-    "org": "NyaNet"
   },
   {
     "ip": "5.175.236.58",
@@ -324,12 +300,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "162.158.180.195",
-    "port": 443,
-    "code": "SE",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.68.183.40",
     "port": 443,
     "code": "SE",
@@ -493,12 +463,6 @@
   },
   {
     "ip": "104.23.224.56",
-    "port": 443,
-    "code": "SE",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.182.75",
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
@@ -1110,12 +1074,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "185.186.78.15",
-    "port": 443,
-    "code": "SE",
-    "org": "Oneprovider.com"
-  },
-  {
     "ip": "104.23.218.69",
     "port": 443,
     "code": "SE",
@@ -1168,12 +1126,6 @@
     "port": 443,
     "code": "SE",
     "org": "Servers Tech Fzco"
-  },
-  {
-    "ip": "172.232.149.77",
-    "port": 443,
-    "code": "SE",
-    "org": "Akamai Technologies, Inc."
   },
   {
     "ip": "150.241.82.157",
@@ -1297,6 +1249,78 @@
   },
   {
     "ip": "104.23.224.48",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "138.124.26.228",
+    "port": 443,
+    "code": "SE",
+    "org": "Aeza Group LLC"
+  },
+  {
+    "ip": "46.21.81.230",
+    "port": 443,
+    "code": "SE",
+    "org": "Baykov Ilya Sergeevich"
+  },
+  {
+    "ip": "207.2.123.197",
+    "port": 443,
+    "code": "SE",
+    "org": "Dfdb LLC"
+  },
+  {
+    "ip": "104.23.221.163",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.183.23",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.182.49",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.23.223.20",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.23.224.17",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.23.217.25",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.183.10",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "147.45.79.3",
+    "port": 443,
+    "code": "SE",
+    "org": "Aeza Group LLC"
+  },
+  {
+    "ip": "104.23.223.27",
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
