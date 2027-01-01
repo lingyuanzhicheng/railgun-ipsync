@@ -78,12 +78,6 @@
     "org": ""
   },
   {
-    "ip": "139.180.159.58",
-    "port": 443,
-    "code": "SG",
-    "org": ""
-  },
-  {
     "ip": "43.174.218.1",
     "port": 443,
     "code": "SG",
@@ -1234,5 +1228,11 @@
     "port": 443,
     "code": "SG",
     "org": "Hong Kong Communications International Co., limited"
+  },
+  {
+    "ip": "43.160.241.174",
+    "port": 443,
+    "code": "SG",
+    "org": "Tencent Cloud Computing (Beijing) Co., Ltd"
   }
 ]

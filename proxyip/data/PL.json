@@ -222,18 +222,6 @@
     "org": "awHost"
   },
   {
-    "ip": "217.12.207.245",
-    "port": 443,
-    "code": "PL",
-    "org": "*"
-  },
-  {
-    "ip": "217.12.207.246",
-    "port": 443,
-    "code": "PL",
-    "org": "*"
-  },
-  {
     "ip": "38.180.51.90",
     "port": 443,
     "code": "PL",
@@ -256,12 +244,6 @@
     "port": 443,
     "code": "PL",
     "org": "Global Connectivity Solutions LLP"
-  },
-  {
-    "ip": "64.176.68.131",
-    "port": 443,
-    "code": "PL",
-    "org": "The Constant Company, LLC"
   },
   {
     "ip": "147.45.126.109",
@@ -318,9 +300,15 @@
     "org": "IROKO Networks Corporation"
   },
   {
-    "ip": "217.30.10.55",
+    "ip": "78.17.173.67",
     "port": 443,
     "code": "PL",
-    "org": "Melbikomas UAB"
+    "org": "Snowd Security OU"
+  },
+  {
+    "ip": "82.118.20.195",
+    "port": 443,
+    "code": "PL",
+    "org": "GF PL GDN"
   }
 ]

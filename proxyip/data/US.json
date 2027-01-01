@@ -204,12 +204,6 @@
     "org": "RackNerd LLC"
   },
   {
-    "ip": "150.230.168.70",
-    "port": 50479,
-    "code": "US",
-    "org": "Oracle Corporation"
-  },
-  {
     "ip": "129.158.198.241",
     "port": 8443,
     "code": "US",
@@ -792,12 +786,6 @@
     "org": "RackNerd LLC"
   },
   {
-    "ip": "107.174.242.250",
-    "port": 443,
-    "code": "US",
-    "org": "RackNerd LLC"
-  },
-  {
     "ip": "107.172.25.160",
     "port": 443,
     "code": "US",
@@ -949,12 +937,6 @@
   },
   {
     "ip": "172.69.23.94",
-    "port": 443,
-    "code": "US",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.69.133.33",
     "port": 443,
     "code": "US",
     "org": "Cloudflare WARP"
@@ -4284,12 +4266,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.71.145.250",
-    "port": 443,
-    "code": "US",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.71.146.143",
     "port": 443,
     "code": "US",
@@ -5232,12 +5208,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.68.22.78",
-    "port": 443,
-    "code": "US",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.68.22.134",
     "port": 443,
     "code": "US",
@@ -6076,12 +6046,6 @@
     "port": 443,
     "code": "US",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "107.173.87.103",
-    "port": 443,
-    "code": "US",
-    "org": "RackNerd LLC"
   },
   {
     "ip": "64.188.27.145",
@@ -7236,12 +7200,6 @@
     "org": "Company 670ebe0bT3WPiqu2"
   },
   {
-    "ip": "107.175.206.50",
-    "port": 443,
-    "code": "US",
-    "org": "RackNerd LLC"
-  },
-  {
     "ip": "104.22.3.84",
     "port": 443,
     "code": "US",
@@ -7938,12 +7896,6 @@
     "org": "RackNerd LLC"
   },
   {
-    "ip": "216.144.234.249",
-    "port": 443,
-    "code": "US",
-    "org": "HostPapa"
-  },
-  {
     "ip": "2.56.122.233",
     "port": 443,
     "code": "US",
@@ -7960,12 +7912,6 @@
     "port": 443,
     "code": "US",
     "org": "Easy Link LLC"
-  },
-  {
-    "ip": "107.174.71.164",
-    "port": 443,
-    "code": "US",
-    "org": "RackNerd LLC"
   },
   {
     "ip": "172.69.133.147",
@@ -7993,12 +7939,6 @@
   },
   {
     "ip": "172.71.146.42",
-    "port": 443,
-    "code": "US",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "172.71.146.100",
     "port": 443,
     "code": "US",
     "org": "Cloudflare WARP"
@@ -8076,12 +8016,6 @@
     "org": "NetLab Global"
   },
   {
-    "ip": "38.207.169.105",
-    "port": 443,
-    "code": "US",
-    "org": "NetLab Global"
-  },
-  {
     "ip": "99.63.206.163",
     "port": 443,
     "code": "US",
@@ -8118,9 +8052,243 @@
     "org": "NetLab Global"
   },
   {
-    "ip": "172.117.126.136",
+    "ip": "155.94.173.121",
     "port": 443,
     "code": "US",
-    "org": "Spectrum"
+    "org": "ContactJam"
+  },
+  {
+    "ip": "23.95.215.195",
+    "port": 443,
+    "code": "US",
+    "org": "RackNerd LLC"
+  },
+  {
+    "ip": "137.184.228.85",
+    "port": 443,
+    "code": "US",
+    "org": "Digital Ocean"
+  },
+  {
+    "ip": "23.94.103.194",
+    "port": 443,
+    "code": "US",
+    "org": "RackNerd LLC"
+  },
+  {
+    "ip": "47.254.57.63",
+    "port": 443,
+    "code": "US",
+    "org": "Alibaba Cloud - US"
+  },
+  {
+    "ip": "107.174.40.115",
+    "port": 443,
+    "code": "US",
+    "org": "ColoCrossing"
+  },
+  {
+    "ip": "64.112.43.251",
+    "port": 443,
+    "code": "US",
+    "org": "CloudCone, LLC"
+  },
+  {
+    "ip": "45.77.185.111",
+    "port": 443,
+    "code": "US",
+    "org": "Vultr Holdings, LLC"
+  },
+  {
+    "ip": "107.172.32.207",
+    "port": 443,
+    "code": "US",
+    "org": "Braham Dutt Sharma"
+  },
+  {
+    "ip": "5.253.38.82",
+    "port": 443,
+    "code": "US",
+    "org": ""
+  },
+  {
+    "ip": "104.22.24.88",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.22.101.121",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.34.147",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.157.56",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.134.210",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.158.10",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.149.147",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.157.11",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.158.7",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.134.247",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.34.155",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.70.205.212",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.191.35",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "185.238.248.159",
+    "port": 443,
+    "code": "US",
+    "org": ""
+  },
+  {
+    "ip": "162.158.89.42",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.23.145",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.151.82",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.22.20.221",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.167.49",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.21.154",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.23.138",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "204.152.215.150",
+    "port": 443,
+    "code": "US",
+    "org": "RackNerd LLC"
+  },
+  {
+    "ip": "172.71.149.123",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.22.22.90",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.64.217.71",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.135.98",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "104.22.20.220",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "45.38.19.230",
+    "port": 443,
+    "code": "US",
+    "org": "Digital LLC"
+  },
+  {
+    "ip": "104.168.14.25",
+    "port": 443,
+    "code": "US",
+    "org": "RackNerd LLC"
+  },
+  {
+    "ip": "172.71.150.248",
+    "port": 443,
+    "code": "US",
+    "org": "Cloudflare WARP"
   }
 ]

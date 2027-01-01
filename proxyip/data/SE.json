@@ -1324,5 +1324,23 @@
     "port": 443,
     "code": "SE",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.232.149.77",
+    "port": 443,
+    "code": "SE",
+    "org": "Akamai Technologies, Inc."
+  },
+  {
+    "ip": "162.158.180.195",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.182.75",
+    "port": 443,
+    "code": "SE",
+    "org": "Cloudflare WARP"
   }
 ]

@@ -480,12 +480,6 @@
     "org": "Cloudwebmanage EU FR"
   },
   {
-    "ip": "132.226.197.103",
-    "port": 443,
-    "code": "DE",
-    "org": "Oracle Cloud Infrastructure (eu-frankfurt-1)"
-  },
-  {
     "ip": "5.75.182.89",
     "port": 443,
     "code": "DE",
@@ -904,12 +898,6 @@
     "port": 443,
     "code": "DE",
     "org": "Chsl ONE LTD"
-  },
-  {
-    "ip": "86.53.110.160",
-    "port": 443,
-    "code": "DE",
-    "org": "GTT"
   },
   {
     "ip": "104.207.130.92",
@@ -2568,12 +2556,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.69.151.70",
-    "port": 443,
-    "code": "DE",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.70.240.20",
     "port": 443,
     "code": "DE",
@@ -3036,12 +3018,6 @@
     "org": "AWS EC2 (eu-central-1)"
   },
   {
-    "ip": "185.207.133.114",
-    "port": 443,
-    "code": "DE",
-    "org": "u1host ltd"
-  },
-  {
     "ip": "185.14.92.80",
     "port": 443,
     "code": "DE",
@@ -3109,12 +3085,6 @@
   },
   {
     "ip": "162.158.86.237",
-    "port": 443,
-    "code": "DE",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.94.31",
     "port": 443,
     "code": "DE",
     "org": "Cloudflare WARP"
@@ -4020,12 +3990,6 @@
     "org": "GWY IT PTY LTD"
   },
   {
-    "ip": "216.57.104.59",
-    "port": 443,
-    "code": "DE",
-    "org": "Timeweb, LLP"
-  },
-  {
     "ip": "46.38.250.225",
     "port": 443,
     "code": "DE",
@@ -4464,12 +4428,6 @@
     "org": "DigitalOcean, LLC"
   },
   {
-    "ip": "86.53.110.15",
-    "port": 443,
-    "code": "DE",
-    "org": "GTT"
-  },
-  {
     "ip": "89.168.67.158",
     "port": 443,
     "code": "DE",
@@ -4890,12 +4848,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "49.12.215.239",
-    "port": 443,
-    "code": "DE",
-    "org": "Hetzner"
-  },
-  {
     "ip": "43.170.58.62",
     "port": 443,
     "code": "DE",
@@ -5154,12 +5106,6 @@
     "org": "Global Connectivity Solutions LLP"
   },
   {
-    "ip": "167.235.69.166",
-    "port": 443,
-    "code": "DE",
-    "org": "Hetzner"
-  },
-  {
     "ip": "172.68.111.5",
     "port": 443,
     "code": "DE",
@@ -5176,12 +5122,6 @@
     "port": 443,
     "code": "DE",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "18.194.131.41",
-    "port": 443,
-    "code": "DE",
-    "org": "AWS EC2 (eu-central-1)"
   },
   {
     "ip": "172.70.250.91",
@@ -5290,12 +5230,6 @@
     "port": 443,
     "code": "DE",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "37.220.82.145",
-    "port": 443,
-    "code": "DE",
-    "org": "Timeweb, LLP"
   },
   {
     "ip": "104.23.199.68",
@@ -5646,12 +5580,6 @@
     "org": "Cloud Hosting Solutions, Limited"
   },
   {
-    "ip": "83.242.100.109",
-    "port": 443,
-    "code": "DE",
-    "org": "365.partners INC"
-  },
-  {
     "ip": "94.237.80.56",
     "port": 443,
     "code": "DE",
@@ -5680,12 +5608,6 @@
     "port": 443,
     "code": "DE",
     "org": "Hetzner"
-  },
-  {
-    "ip": "85.235.66.252",
-    "port": 443,
-    "code": "DE",
-    "org": "netcup GmbH"
   },
   {
     "ip": "104.23.199.40",
@@ -5778,12 +5700,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "31.76.13.195",
-    "port": 443,
-    "code": "DE",
-    "org": "Xorek.Cloud Frankfurt"
-  },
-  {
     "ip": "162.158.202.56",
     "port": 443,
     "code": "DE",
@@ -5860,5 +5776,71 @@
     "port": 443,
     "code": "DE",
     "org": "DA International Group Ltd"
+  },
+  {
+    "ip": "3.67.25.193",
+    "port": 443,
+    "code": "DE",
+    "org": "AWS EC2 (eu-central-1)"
+  },
+  {
+    "ip": "18.197.218.69",
+    "port": 443,
+    "code": "DE",
+    "org": "AWS EC2 (eu-central-1)"
+  },
+  {
+    "ip": "91.98.168.231",
+    "port": 443,
+    "code": "DE",
+    "org": "Cloud Nbg1"
+  },
+  {
+    "ip": "161.35.65.208",
+    "port": 443,
+    "code": "DE",
+    "org": "DigitalOcean, LLC"
+  },
+  {
+    "ip": "140.82.34.21",
+    "port": 443,
+    "code": "DE",
+    "org": "Vultr Holdings, LLC"
+  },
+  {
+    "ip": "46.38.241.239",
+    "port": 443,
+    "code": "DE",
+    "org": "NETCUP-GMBH"
+  },
+  {
+    "ip": "104.22.78.4",
+    "port": 443,
+    "code": "DE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.70.246.187",
+    "port": 443,
+    "code": "DE",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "96.126.129.83",
+    "port": 443,
+    "code": "DE",
+    "org": "Ace Data Centers II"
+  },
+  {
+    "ip": "135.125.228.64",
+    "port": 443,
+    "code": "DE",
+    "org": "OVH GmbH"
+  },
+  {
+    "ip": "167.233.25.42",
+    "port": 443,
+    "code": "DE",
+    "org": "Hetzner"
   }
 ]

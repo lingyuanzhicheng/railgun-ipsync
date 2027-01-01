@@ -816,12 +816,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.70.161.94",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.70.161.143",
     "port": 443,
     "code": "GB",
@@ -1188,12 +1182,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.70.89.72",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.70.91.250",
     "port": 443,
     "code": "GB",
@@ -1330,12 +1318,6 @@
     "port": 443,
     "code": "GB",
     "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "82.38.171.239",
-    "port": 443,
-    "code": "GB",
-    "org": "Hostkey B.V"
   },
   {
     "ip": "163.5.16.50",
@@ -2100,12 +2082,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.70.86.52",
-    "port": 443,
-    "code": "GB",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.70.160.218",
     "port": 443,
     "code": "GB",
@@ -2374,5 +2350,29 @@
     "port": 443,
     "code": "GB",
     "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.26.55",
+    "port": 443,
+    "code": "GB",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.68.229.29",
+    "port": 443,
+    "code": "GB",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.70.86.96",
+    "port": 443,
+    "code": "GB",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "82.153.70.128",
+    "port": 443,
+    "code": "GB",
+    "org": "Ipxo"
   }
 ]

@@ -1414,5 +1414,29 @@
     "port": 443,
     "code": "FI",
     "org": "Hostkey B.V"
+  },
+  {
+    "ip": "77.42.66.7",
+    "port": 443,
+    "code": "FI",
+    "org": "HETZNER-DC"
+  },
+  {
+    "ip": "212.237.219.37",
+    "port": 443,
+    "code": "FI",
+    "org": "Hostkey B.V"
+  },
+  {
+    "ip": "78.17.39.165",
+    "port": 443,
+    "code": "FI",
+    "org": "Snowd Security OU"
+  },
+  {
+    "ip": "142.228.52.77",
+    "port": 443,
+    "code": "FI",
+    "org": "ASPB Ltd"
   }
 ]

@@ -60,12 +60,6 @@
     "org": "CGI GLOBAL LIMITED"
   },
   {
-    "ip": "194.58.34.139",
-    "port": 443,
-    "code": "LV",
-    "org": "RCS Technologies FZE LLC"
-  },
-  {
     "ip": "95.182.90.125",
     "port": 443,
     "code": "LV",
@@ -180,9 +174,21 @@
     "org": "CGI GLOBAL LIMITED"
   },
   {
-    "ip": "46.8.232.48",
+    "ip": "91.197.1.119",
+    "port": 443,
+    "code": "LV",
+    "org": "SIA VEESP"
+  },
+  {
+    "ip": "188.130.154.155",
     "port": 443,
     "code": "LV",
     "org": "CGI GLOBAL LIMITED"
+  },
+  {
+    "ip": "185.242.105.114",
+    "port": 443,
+    "code": "LV",
+    "org": "Veesp"
   }
 ]

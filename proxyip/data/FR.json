@@ -840,12 +840,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "172.69.187.105",
-    "port": 443,
-    "code": "FR",
-    "org": "Cloudflare WARP"
-  },
-  {
     "ip": "172.69.222.153",
     "port": 443,
     "code": "FR",
@@ -1705,12 +1699,6 @@
   },
   {
     "ip": "162.158.22.197",
-    "port": 443,
-    "code": "FR",
-    "org": "Cloudflare WARP"
-  },
-  {
-    "ip": "162.158.23.172",
     "port": 443,
     "code": "FR",
     "org": "Cloudflare WARP"
@@ -2794,5 +2782,59 @@
     "port": 443,
     "code": "FR",
     "org": "Andrey Voskresenskiy"
+  },
+  {
+    "ip": "5.157.51.83",
+    "port": 443,
+    "code": "FR",
+    "org": ""
+  },
+  {
+    "ip": "172.71.126.175",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.23.40",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.118.188",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.134.92",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.69.223.13",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "5.157.51.85",
+    "port": 443,
+    "code": "FR",
+    "org": ""
+  },
+  {
+    "ip": "172.71.135.63",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "162.158.21.28",
+    "port": 443,
+    "code": "FR",
+    "org": "Cloudflare WARP"
   }
 ]

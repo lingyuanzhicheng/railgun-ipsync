@@ -6,12 +6,6 @@
     "org": "JSC TIMEWEB"
   },
   {
-    "ip": "185.128.107.175",
-    "port": 443,
-    "code": "RU",
-    "org": "Firstbyte Hosting"
-  },
-  {
     "ip": "212.41.15.119",
     "port": 443,
     "code": "RU",
@@ -58,18 +52,6 @@
     "port": 443,
     "code": "RU",
     "org": "Firstbyte Hosting"
-  },
-  {
-    "ip": "45.90.46.160",
-    "port": 443,
-    "code": "RU",
-    "org": "BitWeb LLC"
-  },
-  {
-    "ip": "194.226.20.225",
-    "port": 443,
-    "code": "RU",
-    "org": "\"Domain names registrar REG.RU\", Ltd"
   },
   {
     "ip": "81.85.78.197",
@@ -180,12 +162,6 @@
     "org": "Comfortel Ltd"
   },
   {
-    "ip": "83.217.214.103",
-    "port": 443,
-    "code": "RU",
-    "org": "Hosting technology LTD"
-  },
-  {
     "ip": "91.188.214.126",
     "port": 443,
     "code": "RU",
@@ -204,18 +180,6 @@
     "org": "FIRST SERVER, SOCIEDAD LIMITADA"
   },
   {
-    "ip": "217.114.43.99",
-    "port": 443,
-    "code": "RU",
-    "org": "Natalia Aleksandrovna Petrova"
-  },
-  {
-    "ip": "185.5.249.0",
-    "port": 443,
-    "code": "RU",
-    "org": "POWER-SERVERS-ROLE-ORG"
-  },
-  {
     "ip": "194.28.31.154",
     "port": 443,
     "code": "RU",
@@ -226,12 +190,6 @@
     "port": 443,
     "code": "RU",
     "org": "Selectel"
-  },
-  {
-    "ip": "93.77.165.232",
-    "port": 443,
-    "code": "RU",
-    "org": "Yandex.Cloud LLC"
   },
   {
     "ip": "195.211.36.60",
@@ -288,9 +246,15 @@
     "org": ""
   },
   {
-    "ip": "217.70.20.11",
+    "ip": "5.180.137.104",
     "port": 443,
     "code": "RU",
-    "org": "Informational-measuring systems Ltd."
+    "org": "POWER-SERVERS-ROLE-ORG"
+  },
+  {
+    "ip": "95.188.72.67",
+    "port": 443,
+    "code": "RU",
+    "org": "OJSC Rostelecom"
   }
 ]

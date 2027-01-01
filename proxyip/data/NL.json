@@ -228,12 +228,6 @@
     "org": "FiberXpress BV"
   },
   {
-    "ip": "209.250.255.90",
-    "port": 443,
-    "code": "NL",
-    "org": "JW Lucasweg 35"
-  },
-  {
     "ip": "95.179.140.212",
     "port": 443,
     "code": "NL",
@@ -334,12 +328,6 @@
     "port": 443,
     "code": "NL",
     "org": "SIA VEESP"
-  },
-  {
-    "ip": "185.243.112.197",
-    "port": 443,
-    "code": "NL",
-    "org": "CrownCloud"
   },
   {
     "ip": "185.37.8.234",
@@ -936,12 +924,6 @@
     "org": "DigitalOcean, LLC"
   },
   {
-    "ip": "81.22.132.183",
-    "port": 443,
-    "code": "NL",
-    "org": "Serva ONE LTD"
-  },
-  {
     "ip": "138.124.2.178",
     "port": 443,
     "code": "NL",
@@ -1210,12 +1192,6 @@
     "port": 443,
     "code": "NL",
     "org": ""
-  },
-  {
-    "ip": "172.71.103.96",
-    "port": 443,
-    "code": "NL",
-    "org": "Cloudflare WARP"
   },
   {
     "ip": "172.71.103.228",
@@ -1860,12 +1836,6 @@
     "org": "NetGrid Host LTD"
   },
   {
-    "ip": "176.119.141.154",
-    "port": 443,
-    "code": "NL",
-    "org": "Snowd Security OU"
-  },
-  {
     "ip": "172.70.46.234",
     "port": 443,
     "code": "NL",
@@ -2292,12 +2262,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "2.26.138.70",
-    "port": 443,
-    "code": "NL",
-    "org": "NKtelecom INC"
-  },
-  {
     "ip": "172.71.181.40",
     "port": 443,
     "code": "NL",
@@ -2478,12 +2442,6 @@
     "org": "Skystark VPS"
   },
   {
-    "ip": "185.130.107.43",
-    "port": 443,
-    "code": "NL",
-    "org": ""
-  },
-  {
     "ip": "202.148.52.85",
     "port": 443,
     "code": "NL",
@@ -2590,12 +2548,6 @@
     "port": 443,
     "code": "NL",
     "org": "Individual Entrepreneur Anton Levin"
-  },
-  {
-    "ip": "107.189.25.220",
-    "port": 443,
-    "code": "NL",
-    "org": "FranTech Solutions"
   },
   {
     "ip": "144.124.237.204",
@@ -2928,12 +2880,6 @@
     "org": "Cloudflare WARP"
   },
   {
-    "ip": "46.151.29.64",
-    "port": 443,
-    "code": "NL",
-    "org": "Servers Tech Fzco"
-  },
-  {
     "ip": "77.239.122.247",
     "port": 443,
     "code": "NL",
@@ -2962,5 +2908,41 @@
     "port": 443,
     "code": "NL",
     "org": "Snowd Security OU"
+  },
+  {
+    "ip": "104.23.170.31",
+    "port": 443,
+    "code": "NL",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.71.101.72",
+    "port": 443,
+    "code": "NL",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "37.49.227.200",
+    "port": 443,
+    "code": "NL",
+    "org": "ESTOXY OU"
+  },
+  {
+    "ip": "104.23.173.21",
+    "port": 443,
+    "code": "NL",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "172.70.45.80",
+    "port": 443,
+    "code": "NL",
+    "org": "Cloudflare WARP"
+  },
+  {
+    "ip": "93.115.18.157",
+    "port": 443,
+    "code": "NL",
+    "org": "Mvps LTD"
   }
 ]

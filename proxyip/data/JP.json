@@ -12,12 +12,6 @@
     "org": "Vultr Holdings, LLC"
   },
   {
-    "ip": "138.2.59.96",
-    "port": 10129,
-    "code": "JP",
-    "org": "Oracle Corporation"
-  },
-  {
     "ip": "131.186.63.89",
     "port": 11655,
     "code": "JP",
@@ -97,12 +91,6 @@
   },
   {
     "ip": "160.16.103.102",
-    "port": 443,
-    "code": "JP",
-    "org": "SAKURA Internet Inc."
-  },
-  {
-    "ip": "160.16.209.61",
     "port": 443,
     "code": "JP",
     "org": "SAKURA Internet Inc."
@@ -520,5 +508,17 @@
     "port": 443,
     "code": "JP",
     "org": "SAKURA Internet Inc."
+  },
+  {
+    "ip": "147.45.49.205",
+    "port": 443,
+    "code": "JP",
+    "org": "Global Connectivity Solutions LLP"
+  },
+  {
+    "ip": "107.148.118.151",
+    "port": 443,
+    "code": "JP",
+    "org": ""
   }
 ]
